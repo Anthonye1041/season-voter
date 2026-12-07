@@ -1,0 +1,78 @@
+/*
+winter color: #78cde2
+winter hover button color: #4e8694
+*/
+
+body {
+  background-color: antiquewhite;
+  text-align: center;
+  font-size: 20px;
+}
+
+.buttons-display {
+  display: flex;
+  gap: 10px
+}
+
+.button-frame {
+  display: flex;
+  width: 50%;
+  flex-direction: column;
+  text-align: center;
+  align-content: center;
+  border-style: solid;
+  border-radius: 8px;
+  background-color: ghostwhite;
+}
+
+.buttons {
+  margin-top: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+  margin-bottom: 20px;
+  background-color: none;
+  padding: 16px 24px;
+  color: black;
+  border: 2px black;
+  border-radius: 5px;
+  box-shadow: none;
+  text-align: center;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0px 2px 2px lightgray;
+  text-transform: uppercase;
+}
+
+.buttons.winter {
+  background-color: #78cde2;
+}
+
+.buttons.spring {
+  background-color: #72a139;
+}
+
+.buttons.summer {
+  background-color: #e5e82c;
+}
+
+.buttons.fall {
+  background-color: #e97e20;
+}
+
+.buttons:hover {
+  transition: 250ms;
+  background-color: #00000010;
+}
+
+.statistics {
+  display: flex;
+  margin-left: 20%;
+  margin-right: 20%;
+  flex-direction: column;
+  text-align: center;
+  align-content: center;
+  border-style: solid;
+  border-radius: 8px;
+  background-color: ghostwhite;
+}
